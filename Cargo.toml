@@ -11,11 +11,11 @@ libc = "0.2"
 x11rb = "0.13"
 # The helpers' own daemons, built as libraries from the NIRUWM repository
 # (niruwm/embed): the same code as the separate programs. Pin these to the
-# NIRUWM release tag that ships the embed/ packages when releasing.
-niruwm-embed-ctl = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
-niruwm-embed-idle = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
-niruwm-embed-clipboard = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
-niruwm-embed-gestures = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
+# NIRUWM release tag that ships the embed/ packages.
+niruwm-embed-ctl = { git = "https://github.com/nirucon/niruwm", tag = "v0.43.0" }
+niruwm-embed-idle = { git = "https://github.com/nirucon/niruwm", tag = "v0.43.0" }
+niruwm-embed-clipboard = { git = "https://github.com/nirucon/niruwm", tag = "v0.43.0" }
+niruwm-embed-gestures = { git = "https://github.com/nirucon/niruwm", tag = "v0.43.0" }
 
 [profile.release]
 lto = true

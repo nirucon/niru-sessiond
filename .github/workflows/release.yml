@@ -1,0 +1,36 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+          targets: x86_64-unknown-linux-musl
+      - run: sudo apt-get update && sudo apt-get install -y musl-tools
+      - run: cargo fmt --check && cargo clippy --locked --all-targets -- -D warnings && cargo test --locked
+      - run: cargo build --release --locked --target x86_64-unknown-linux-musl
+      - name: Version and static binary
+        run: |
+          bin=target/x86_64-unknown-linux-musl/release/niru-sessiond
+          test "$($bin --version)" = "NIRU-SESSIOND ${GITHUB_REF_NAME#v}"
+          file "$bin"
+          if ldd "$bin" 2>&1 | grep -q "=>"; then echo "::error::$bin is dynamically linked"; exit 1; fi
+      - run: |
+          mkdir -p dist
+          cp target/x86_64-unknown-linux-musl/release/niru-sessiond dist/
+          cd dist && sha256sum niru-sessiond > SHA256SUMS && cat SHA256SUMS
+      # One job builds and publishes: no artifact upload (NIRUX convention).
+      - uses: softprops/action-gh-release@v2
+        with:
+          make_latest: true
+          files: |
+            dist/niru-sessiond
+            dist/SHA256SUMS
+          generate_release_notes: true

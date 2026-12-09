@@ -325,7 +325,7 @@ dependencies = [
 [[package]]
 name = "nirudbus"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?branch=p9e-lib#2819043d76cee60812a141f6b8f55246663d1369"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.43.0#3186cb45b7d4d38d1eaf8fd15fc71b0d304649e2"
 dependencies = [
  "libc",
 ]
@@ -333,7 +333,7 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-clipboard"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?branch=p9e-lib#2819043d76cee60812a141f6b8f55246663d1369"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.43.0#3186cb45b7d4d38d1eaf8fd15fc71b0d304649e2"
 dependencies = [
  "chrono",
  "indexmap",
@@ -352,7 +352,7 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-ctl"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?branch=p9e-lib#2819043d76cee60812a141f6b8f55246663d1369"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.43.0#3186cb45b7d4d38d1eaf8fd15fc71b0d304649e2"
 dependencies = [
  "chrono",
  "indexmap",
@@ -371,7 +371,7 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-gestures"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?branch=p9e-lib#2819043d76cee60812a141f6b8f55246663d1369"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.43.0#3186cb45b7d4d38d1eaf8fd15fc71b0d304649e2"
 dependencies = [
  "chrono",
  "indexmap",
@@ -390,7 +390,7 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-idle"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?branch=p9e-lib#2819043d76cee60812a141f6b8f55246663d1369"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.43.0#3186cb45b7d4d38d1eaf8fd15fc71b0d304649e2"
 dependencies = [
  "chrono",
  "indexmap",
