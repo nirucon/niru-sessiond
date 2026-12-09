@@ -1,0 +1,26 @@
+[package]
+name = "niru-sessiond"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+description = "One process for the NIRUX session helpers: session daemon, idle ladder, clipboard history and touchpad gestures"
+
+[dependencies]
+libc = "0.2"
+x11rb = "0.13"
+# The helpers' own daemons, built as libraries from the NIRUWM repository
+# (niruwm/embed): the same code as the separate programs. Pin these to the
+# NIRUWM release tag that ships the embed/ packages when releasing.
+niruwm-embed-ctl = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
+niruwm-embed-idle = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
+niruwm-embed-clipboard = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
+niruwm-embed-gestures = { git = "https://github.com/nirucon/niruwm", branch = "p9e-lib" }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+# A panic in one task is caught on its thread and that task restarted; with
+# "abort" it would end every task.
+panic = "unwind"

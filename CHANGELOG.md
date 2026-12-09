@@ -1,0 +1,23 @@
+# Changelog
+
+## 0.1.0 (unreleased)
+
+First version, for NIRUX 0.15.0.
+
+- One process for four NIRUX session helpers: the session daemon
+  (`niructl session`), the idle ladder (NIRUIDLE), the clipboard history and
+  the touchpad gestures. Each runs as a task on its own thread with the same
+  code as the separate program (the `niruwm/embed` library packages).
+- A panic or a failure in one task is caught on its thread; that task starts
+  again after 1 s, doubling to 60 s, and is left stopped after five failures in
+  ten minutes. The other tasks are not affected.
+- A single event loop: `poll` on the control socket, the task pipe and the X
+  connection, with a timeout only while a restart is due. It ends with the X
+  session.
+- `niru-sessiond status [--json]`, `restart TASK`, `tasks`, `--version`.
+- `--only`, `--without`, `--no-sleep-lock` and `--session-parts` choose what
+  runs; one host per display.
+- Measured on othala (private Xvfb, 10 minutes idle, the same helpers both
+  ways): 4 processes become 1, RSS 13.0 MB becomes 4.9 MB, PSS 6.0 MB becomes
+  2.9 MB; idle wakeups are the same (0.10 per second, all from the idle
+  ladder's own timer).
