@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 (2026-12-10)
+
+- Built from NIRUWM 0.44.0's embed packages. The session task reaps the
+  compositor it starts again on AC and stops on battery, so no
+  `[picom] <defunct>` stays under NIRU-SESSIOND (found on niruxwork); the
+  frugal mode message says truthfully what it does; `[battery]
+  frugal_compositor = false` keeps the compositor on battery.
+
 ## 0.1.0 (2026-12-09)
 
 First version, for NIRUX 0.15.0.
