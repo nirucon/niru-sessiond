@@ -312,7 +312,7 @@ dependencies = [
 
 [[package]]
 name = "niru-sessiond"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "libc",
  "niruwm-embed-clipboard",
@@ -325,20 +325,26 @@ dependencies = [
 [[package]]
 name = "nirudbus"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?tag=v0.44.0#5355c08cc2ae84dbeea81279e73014da93bd55d2"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.53.0#62e890713b39ebc59c04a82c194701ab3c6ba343"
 dependencies = [
  "libc",
 ]
 
 [[package]]
+name = "nirufont-icons"
+version = "0.1.0"
+source = "git+https://github.com/nirucon/nirufont?tag=v0.1.0#5a1d22797073af51c67d63cde1c6739b36488b07"
+
+[[package]]
 name = "niruwm-embed-clipboard"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?tag=v0.44.0#5355c08cc2ae84dbeea81279e73014da93bd55d2"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.53.0#62e890713b39ebc59c04a82c194701ab3c6ba343"
 dependencies = [
  "chrono",
  "indexmap",
  "libc",
  "nirudbus",
+ "nirufont-icons",
  "nirux-ipc",
  "png",
  "serde",
@@ -352,12 +358,13 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-ctl"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?tag=v0.44.0#5355c08cc2ae84dbeea81279e73014da93bd55d2"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.53.0#62e890713b39ebc59c04a82c194701ab3c6ba343"
 dependencies = [
  "chrono",
  "indexmap",
  "libc",
  "nirudbus",
+ "nirufont-icons",
  "nirux-ipc",
  "png",
  "serde",
@@ -371,12 +378,13 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-gestures"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?tag=v0.44.0#5355c08cc2ae84dbeea81279e73014da93bd55d2"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.53.0#62e890713b39ebc59c04a82c194701ab3c6ba343"
 dependencies = [
  "chrono",
  "indexmap",
  "libc",
  "nirudbus",
+ "nirufont-icons",
  "nirux-ipc",
  "png",
  "serde",
@@ -390,12 +398,13 @@ dependencies = [
 [[package]]
 name = "niruwm-embed-idle"
 version = "0.1.0"
-source = "git+https://github.com/nirucon/niruwm?tag=v0.44.0#5355c08cc2ae84dbeea81279e73014da93bd55d2"
+source = "git+https://github.com/nirucon/niruwm?tag=v0.53.0#62e890713b39ebc59c04a82c194701ab3c6ba343"
 dependencies = [
  "chrono",
  "indexmap",
  "libc",
  "nirudbus",
+ "nirufont-icons",
  "nirux-ipc",
  "png",
  "serde",

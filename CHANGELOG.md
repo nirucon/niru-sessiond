@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.2 (2026-12-19)
+
+- Built from NIRUWM 0.53.0's embed packages (was 0.44.0). The session task
+  keeps a laptop on the balanced power profile on battery until the charge
+  drops below `[battery] power_saver_below_percent` (default 30), then
+  power-saver; before, power-saver for the whole battery capped an AMD
+  Strix Point laptop at 2 GHz and the desktop lagged. It also brings the
+  session daemon changes of NIRUWM 0.45 to 0.53.
+
 ## 0.1.1 (2026-12-10)
 
 - Built from NIRUWM 0.44.0's embed packages. The session task reaps the
