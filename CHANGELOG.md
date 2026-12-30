@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 (2026-12-30)
+
+- Built from NIRUWM 0.58.1's embed packages (was 0.58.0). Studio mode
+  forces the PipeWire buffer and rate again when PipeWire restarts, and
+  the xrun watch follows the new PipeWire process.
+
 ## 0.1.4 (2026-12-30)
 
 - Built from NIRUWM 0.58.0's embed packages (was 0.57.0). Studio mode's
