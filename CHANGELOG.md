@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.3 (2026-12-30)
+
+- Built from NIRUWM 0.57.0's embed packages (was 0.53.0). The idle task
+  publishes who keeps the screen awake (`_NIRUIDLE_HOLDERS`, NIRUBAR's
+  `awake` module) and answers `niructl idle ignore`; a locked screen always
+  goes dark, also while a program holds a wake lock (0.56). The session
+  task has the new `studio` part: on battery one notice asking for the
+  charger, `performance` once it is plugged in, and the xrun watch whose
+  warning NIRUBAR's `xruns` module shows. It also brings the other session
+  daemon and idle changes of NIRUWM 0.54 to 0.57.
+
 ## 0.1.2 (2026-12-19)
 
 - Built from NIRUWM 0.53.0's embed packages (was 0.44.0). The session task
