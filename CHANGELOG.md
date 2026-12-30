@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.4 (2026-12-30)
+
+- Built from NIRUWM 0.58.0's embed packages (was 0.57.0). Studio mode's
+  xrun watch leaves out xruns within `[studio] xrun_grace_seconds`
+  (default 10) of the watch starting or of a driver changing its buffer
+  or rate, so the quantum switch no longer shows a warning; `nirudaw`
+  (NIRUDAW) is in the default `daw_classes`.
+
 ## 0.1.3 (2026-12-30)
 
 - Built from NIRUWM 0.57.0's embed packages (was 0.53.0). The idle task

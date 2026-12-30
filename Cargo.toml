@@ -1,6 +1,6 @@
 [package]
 name = "niru-sessiond"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 rust-version = "1.75"
 license = "MIT"
@@ -12,10 +12,10 @@ x11rb = "0.13"
 # The helpers' own daemons, built as libraries from the NIRUWM repository
 # (niruwm/embed): the same code as the separate programs. Pin these to the
 # NIRUWM release tag that ships the embed/ packages.
-niruwm-embed-ctl = { git = "https://github.com/nirucon/niruwm", tag = "v0.57.0" }
-niruwm-embed-idle = { git = "https://github.com/nirucon/niruwm", tag = "v0.57.0" }
-niruwm-embed-clipboard = { git = "https://github.com/nirucon/niruwm", tag = "v0.57.0" }
-niruwm-embed-gestures = { git = "https://github.com/nirucon/niruwm", tag = "v0.57.0" }
+niruwm-embed-ctl = { git = "https://github.com/nirucon/niruwm", tag = "v0.58.0" }
+niruwm-embed-idle = { git = "https://github.com/nirucon/niruwm", tag = "v0.58.0" }
+niruwm-embed-clipboard = { git = "https://github.com/nirucon/niruwm", tag = "v0.58.0" }
+niruwm-embed-gestures = { git = "https://github.com/nirucon/niruwm", tag = "v0.58.0" }
 
 [profile.release]
 lto = true
